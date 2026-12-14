@@ -14,7 +14,7 @@ gtag('config', 'G-J4Y9Q9FTN3');
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Attrivix — Connected Intelligence for Credit Unions</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root { --orange:#E8612A; --orange-light:#FDF1EB; --orange-mid:#E8612A; --navy:#0d1f35; --navy-mid:#1a3050; --text:#0d1f35; --muted:#5a6878; --border:rgba(13,31,53,0.1); --bg:#f8f8f6; --white:#ffffff; }
@@ -57,13 +57,28 @@ h2 em { font-style:normal; color:var(--orange-mid); }
 .symptom-text { font-size:0.82rem; color:var(--muted); line-height:1.6; }
 .what-changes { background:var(--orange-light); padding:100px 48px; }
 .what-changes-inner { max-width:1100px; margin:0 auto; }
-.hiw-steps { list-style:none; display:grid; grid-template-columns:repeat(3,1fr); gap:2px; margin:24px 0 0; padding:0; background:var(--border); }
-.hiw-step { background:var(--white); padding:16px 16px 18px; }
-.hiw-step-num { display:inline-flex; align-items:center; justify-content:center; width:24px; height:24px; border-radius:50%; background:var(--orange); color:var(--white); font-size:0.72rem; font-weight:700; margin-bottom:8px; }
-.hiw-step-title { font-size:0.88rem; font-weight:700; color:var(--navy); margin-bottom:4px; }
-.hiw-step-text { font-size:0.78rem; color:var(--muted); line-height:1.55; }
-@media (max-width:768px) { .hiw-steps { grid-template-columns:1fr; } .hiw-step { display:grid; grid-template-columns:24px 1fr; column-gap:12px; padding:14px 16px; } .hiw-step-num { grid-row:span 2; margin-bottom:0; } }
-.report-mock { margin-top:36px; background:var(--white); border:1px solid var(--border); border-radius:4px; overflow:hidden; text-align:left; max-width:640px; }
+.what-changes .body-text { margin-top:20px; }
+.hiw-flow { display:grid; grid-template-columns:minmax(150px,200px) auto minmax(210px,280px) auto minmax(220px,300px); align-items:center; gap:16px 18px; margin-top:36px; }
+.hiw-sources { display:flex; flex-direction:column; gap:8px; }
+.hiw-source { background:var(--white); border:1px solid rgba(13,31,53,0.12); border-radius:4px; padding:11px 14px; color:var(--navy); font-size:0.92rem; font-weight:500; text-align:center; }
+.hiw-arrow { display:flex; align-items:center; justify-content:center; color:var(--navy); }
+.hiw-arrow svg { display:block; }
+.hiw-hub { background:var(--navy); border-radius:4px; padding:28px 22px; text-align:center; }
+.hiw-hub-name { color:var(--orange); font-size:1.7rem; font-weight:700; letter-spacing:-0.02em; line-height:1.1; margin-bottom:10px; }
+.hiw-hub p { color:var(--white); font-size:0.82rem; font-weight:400; line-height:1.45; margin:0 auto; max-width:16em; }
+.hiw-result { background:var(--white); border:1px solid rgba(13,31,53,0.1); border-radius:4px; overflow:hidden; }
+.hiw-result-label { background:var(--orange-light); color:var(--orange); font-size:0.7rem; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; padding:10px 18px; }
+.hiw-result-body { padding:16px 18px 18px; }
+.hiw-result-line { color:var(--navy); font-size:1.02rem; font-weight:500; line-height:1.35; }
+.hiw-result-line + .hiw-result-line { margin-top:8px; }
+.hiw-line { margin-top:28px; color:var(--navy); font-weight:600; font-size:1.2rem; }
+.hiw-report-lead { margin:40px 0 14px; color:var(--navy); font-size:0.98rem; font-weight:400; max-width:640px; line-height:1.5; }
+@media (max-width:768px) {
+  .hiw-flow { grid-template-columns:1fr; justify-items:center; gap:14px; }
+  .hiw-sources, .hiw-hub, .hiw-result { width:100%; max-width:420px; }
+  .hiw-arrow svg { transform:rotate(90deg); }
+}
+.report-mock { margin-top:0; background:var(--white); border:1px solid var(--border); border-radius:4px; overflow:hidden; text-align:left; max-width:640px; }
 .report-mock-header { display:flex; justify-content:space-between; padding:16px 20px; border-bottom:1px solid var(--border); }
 .report-mock-title { font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase; font-weight:500; }
 .report-mock-period { font-size:0.68rem; color:var(--muted); }
@@ -202,12 +217,31 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 <div class="what-changes-inner">
 <div class="section-label">How it works</div>
 <h2>We connect the systems that were never meant to talk to each other.</h2>
-<p class="body-text" style="margin-top:20px">Attrivix connects what your marketing spend did to what your lending team funded. Delivered automatically every month.</p>
-<ol class="hiw-steps">
-<li class="hiw-step"><span class="hiw-step-num">1</span><div class="hiw-step-title">Connect</div><div class="hiw-step-text">Connect your core, LOS, CRM and marketing tools.</div></li>
-<li class="hiw-step"><span class="hiw-step-num">2</span><div class="hiw-step-title">Unify</div><div class="hiw-step-text">Attrivix builds one unified data layer inside your own Microsoft tenant. Your data stays yours.</div></li>
-<li class="hiw-step"><span class="hiw-step-num">3</span><div class="hiw-step-title">Report</div><div class="hiw-step-text">Get a monthly report tying each campaign to the loans it funded. The same clean data can feed your AI tools.</div></li>
-</ol>
+<p class="body-text">Core, LOS, marketing, call center, and website activity all live in separate systems today. Attrivix connects them where they already sit.</p>
+<div class="hiw-flow">
+<div class="hiw-sources">
+<div class="hiw-source">Core</div>
+<div class="hiw-source">LOS</div>
+<div class="hiw-source">Marketing</div>
+<div class="hiw-source">Call Center</div>
+<div class="hiw-source">Website</div>
+</div>
+<div class="hiw-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h12M13 6l6 6-6 6"/></svg></div>
+<div class="hiw-hub">
+<div class="hiw-hub-name">Attrivix</div>
+<p>Connects what's already there. Nothing leaves your tenant.</p>
+</div>
+<div class="hiw-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h12M13 6l6 6-6 6"/></svg></div>
+<div class="hiw-result">
+<div class="hiw-result-label">What you get</div>
+<div class="hiw-result-body">
+<div class="hiw-result-line">One view of the member journey</div>
+<div class="hiw-result-line">First touch to funded loan</div>
+</div>
+</div>
+</div>
+<p class="hiw-line">If we can connect it, we can see it.</p>
+<p class="hiw-report-lead">One example of what that view shows you: funded loans by campaign.</p>
 <div class="report-mock">
 <div class="report-mock-header"><div class="report-mock-title">Sample monthly report</div><div class="report-mock-period">Illustrative</div></div>
 <div class="report-row head"><span>Campaign</span><span>Channel</span><span class="amt">Funded</span></div>
