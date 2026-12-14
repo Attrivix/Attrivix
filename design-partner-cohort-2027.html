@@ -54,7 +54,7 @@ h2 { font-size:clamp(1.8rem,3.6vw,2.6rem); color:var(--navy); line-height:1.2; m
 .tiers { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
 .tier { background:var(--white); border:1px solid rgba(13,31,53,0.25); border-radius:4px; padding:28px 18px; text-align:center; }
 .tier-range { font-size:1.05rem; font-weight:700; color:var(--navy); margin-bottom:6px; }
-.tier-label { font-size:0.72rem; color:var(--muted); letter-spacing:0.04em; }
+.tier-label { font-size:0.72rem; color:var(--orange); letter-spacing:0.04em; }
 @media (max-width:640px) { .tiers { grid-template-columns:1fr; } }
 .benefits { list-style:none; display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:8px; }
 .benefit { background:var(--white); border:1px solid rgba(13,31,53,0.25); border-radius:4px; padding:32px 28px; }
@@ -74,8 +74,6 @@ footer a:hover { color:var(--orange); }
 .footer-social .fs-label { font-size:.75rem; color:rgba(255,255,255,.6); letter-spacing:.06em; }
 .footer-social a { opacity:.85; display:inline-flex; align-items:center; justify-content:center; width:28px; height:28px; color:#fff; transition:color .15s; }
 .footer-social a:hover { color:var(--orange); }
-.see-proto { margin-top:28px; }
-.see-proto p { font-size:1.05rem; color:var(--navy); margin-bottom:16px; }
 .see-proto a { display:inline-block; background:transparent; color:var(--navy); padding:15px 36px; font-size:0.85rem; font-weight:500; line-height:1.6; text-decoration:none; text-align:center; border:1.5px solid var(--navy); border-radius:2px; }
 .see-proto a:hover { background:var(--navy); color:var(--white); }
 .see-proto a:focus { outline:none; }
@@ -121,7 +119,11 @@ html.keyboard-nav .see-proto a:focus-visible { outline:2px solid var(--orange); 
 <li class="benefit"><div class="benefit-num">2</div><div class="benefit-title">Direct input on what gets built next</div></li>
 <li class="benefit"><div class="benefit-num">3</div><div class="benefit-title">Pricing locked in as a founding partner</div></li>
 </ul>
-<div class="see-proto"><p>Want to see what you'd be shaping?</p><a href="how-it-works.html">See the working prototype →</a></div>
+</section>
+
+<section class="see-proto">
+<h2>Want to see what you'd be shaping?</h2>
+<a href="how-it-works.html">See the working prototype →</a>
 </section>
 
 <div class="close-strip">
