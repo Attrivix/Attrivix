@@ -74,9 +74,10 @@ footer a:hover { color:var(--orange); }
 .footer-social .fs-label { font-size:.75rem; color:rgba(255,255,255,.6); letter-spacing:.06em; }
 .footer-social a { opacity:.85; display:inline-flex; align-items:center; justify-content:center; width:28px; height:28px; color:#fff; transition:color .15s; }
 .footer-social a:hover { color:var(--orange); }
-.see-proto { margin-top:28px; font-size:1.05rem; color:var(--navy); }
-.see-proto a { color:var(--orange); font-weight:600; text-decoration:none; }
-.see-proto a:hover { text-decoration:underline; text-underline-offset:3px; }
+.see-proto { margin-top:28px; }
+.see-proto p { font-size:1.05rem; color:var(--navy); margin-bottom:16px; }
+.see-proto a { display:inline-block; background:transparent; color:var(--navy); padding:15px 36px; font-size:0.85rem; font-weight:500; line-height:1.6; text-decoration:none; text-align:center; border:1.5px solid var(--navy); border-radius:2px; }
+.see-proto a:hover { background:var(--navy); color:var(--white); }
 .see-proto a:focus { outline:none; }
 html.keyboard-nav .see-proto a:focus-visible { outline:2px solid var(--orange); outline-offset:3px; }
 @media (max-width:1040px) { nav { flex-wrap:wrap; row-gap:12px; } .nav-links { width:100%; flex-wrap:wrap; } }
@@ -120,7 +121,7 @@ html.keyboard-nav .see-proto a:focus-visible { outline:2px solid var(--orange); 
 <li class="benefit"><div class="benefit-num">2</div><div class="benefit-title">Direct input on what gets built next</div></li>
 <li class="benefit"><div class="benefit-num">3</div><div class="benefit-title">Pricing locked in as a founding partner</div></li>
 </ul>
-<p class="see-proto">Want to see what you'd be shaping? <a href="how-it-works.html">See the working prototype →</a></p>
+<div class="see-proto"><p>Want to see what you'd be shaping?</p><a href="how-it-works.html">See the working prototype →</a></div>
 </section>
 
 <div class="close-strip">
