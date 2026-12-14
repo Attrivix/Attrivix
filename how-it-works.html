@@ -50,7 +50,10 @@ h1 .vix { color:var(--orange); }
 .hdm-inputs li { background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); border-radius:4px; padding:8px 10px; color:#fff; font-size:0.86rem; font-weight:500; text-align:center; }
 .hdm-arrow { display:flex; align-items:center; justify-content:center; color:rgba(255,255,255,0.72); align-self:center; }
 .hdm-arrow svg { display:block; }
-.hdm-layer { border:2px solid rgba(255,255,255,0.88); border-radius:4px; padding:16px 14px 16px; background:rgba(255,255,255,0.03); display:flex; flex-direction:column; }
+.hdm-layer { border-radius:4px; padding:16px 14px 16px; background:rgba(255,255,255,0.03); display:flex; flex-direction:column; }
+.hdm-layer-1 { border:1px solid rgba(255,255,255,0.35); }
+.hdm-layer-2 { border:2px dashed var(--orange); }
+.hdm-layer-3 { border:2px solid rgba(255,255,255,0.88); }
 .diagram h3 { color:#fff; font-size:1.05rem; font-weight:700; line-height:1.25; margin:0 0 8px; }
 .hdm-layer p { color:rgba(255,255,255,0.82); font-size:0.88rem; font-weight:400; line-height:1.45; margin:0; }
 .hdm-ask { background:#fff; color:var(--navy); border-radius:18px 18px 18px 6px; padding:16px 16px 18px; align-self:center; }
@@ -124,19 +127,19 @@ footer .footer-social a:hover,footer .footer-social a:focus-visible{color:var(--
 </ul>
 </div>
 <div class="hdm-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h12M13 6l6 6-6 6"/></svg></div>
-<article class="hdm-layer">
+<article class="hdm-layer hdm-layer-1">
 <div class="hdm-kicker">Layer 1</div>
 <h3>Ingestion</h3>
 <p>The six credit union systems are brought in.</p>
 </article>
 <div class="hdm-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h12M13 6l6 6-6 6"/></svg></div>
-<article class="hdm-layer">
+<article class="hdm-layer hdm-layer-2">
 <div class="hdm-kicker">Layer 2</div>
 <h3>Resolution and logic</h3>
 <p>Records are tokenized and matched to one person, or to the same household.</p>
 </article>
 <div class="hdm-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h12M13 6l6 6-6 6"/></svg></div>
-<article class="hdm-layer">
+<article class="hdm-layer hdm-layer-3">
 <div class="hdm-kicker">Layer 3</div>
 <h3>Output</h3>
 <p>Dashboards in Power BI, and answers in Copilot.</p>
