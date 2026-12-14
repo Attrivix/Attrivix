@@ -72,6 +72,11 @@ h2 em { font-style:normal; color:var(--orange-mid); }
 .hiw-result-line { color:var(--navy); font-size:1.02rem; font-weight:500; line-height:1.35; }
 .hiw-result-line + .hiw-result-line { margin-top:8px; }
 .hiw-line { margin-top:28px; color:var(--navy); font-weight:600; font-size:1.2rem; }
+.hiw-more { margin-top:10px; }
+.hiw-more a { color:var(--navy); font-size:0.92rem; font-weight:500; text-decoration:underline; text-underline-offset:3px; }
+.hiw-more a:hover { color:var(--orange); }
+.hiw-more a:focus { outline:none; }
+html.keyboard-nav .hiw-more a:focus-visible { outline:2px solid var(--orange); outline-offset:3px; }
 .hiw-report-lead { margin:40px 0 14px; color:var(--navy); font-size:0.98rem; font-weight:400; max-width:640px; line-height:1.5; }
 @media (max-width:768px) {
   .hiw-flow { grid-template-columns:1fr; justify-items:center; gap:14px; }
@@ -241,6 +246,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 </div>
 </div>
 <p class="hiw-line">If we can connect it, we can see it.</p>
+<p class="hiw-more"><a href="design-partner-cohort-2027.html#how-data-moves">See how data moves through Attrivix</a></p>
 <p class="hiw-report-lead">One example of what that view shows you: funded loans by campaign.</p>
 <div class="report-mock">
 <div class="report-mock-header"><div class="report-mock-title">Sample monthly report</div><div class="report-mock-period">Illustrative</div></div>

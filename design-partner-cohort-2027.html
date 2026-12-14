@@ -75,8 +75,45 @@ footer a:hover { color:var(--orange); }
 .footer-social .fs-label { font-size:.75rem; color:rgba(255,255,255,.6); letter-spacing:.06em; }
 .footer-social a { opacity:.85; display:inline-flex; align-items:center; justify-content:center; width:28px; height:28px; color:#fff; transition:color .15s; }
 .footer-social a:hover { color:var(--orange); }
+#how-data-moves { background:var(--navy); max-width:none; margin:0; padding:72px 48px 56px; scroll-margin-top:110px; border-bottom:1px solid rgba(255,255,255,0.12); }
+.hdm-inner { max-width:1100px; margin:0 auto; }
+.hdm-head { display:flex; justify-content:space-between; align-items:flex-start; gap:28px; }
+#how-data-moves h2 { color:#fff; max-width:14em; margin-bottom:14px; }
+.hdm-sub { color:rgba(255,255,255,0.78); font-size:1.02rem; font-weight:400; line-height:1.6; max-width:48em; margin:0 0 14px; }
+.hdm-lead { color:#fff; font-size:1.02rem; font-weight:500; line-height:1.5; max-width:40em; margin:0; }
+.hdm-note { flex:none; margin:4px 0 0; font-size:0.75rem; line-height:1.4; color:rgba(255,255,255,0.62); border:1px solid rgba(255,255,255,0.22); border-radius:4px; padding:7px 10px; }
+.hdm-flow { display:grid; grid-template-columns:minmax(112px,0.85fr) auto minmax(148px,1fr) auto minmax(168px,1.2fr) auto minmax(148px,1fr) auto minmax(176px,1.05fr); gap:12px 8px; align-items:stretch; margin-top:36px; }
+.hdm-col-label, .hdm-kicker { font-size:0.68rem; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:var(--orange); margin-bottom:8px; }
+.hdm-inputs ul { list-style:none; display:flex; flex-direction:column; gap:8px; }
+.hdm-inputs li { background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); border-radius:4px; padding:8px 10px; color:#fff; font-size:0.86rem; font-weight:500; text-align:center; }
+.hdm-arrow { display:flex; align-items:center; justify-content:center; color:rgba(255,255,255,0.72); align-self:center; }
+.hdm-arrow svg { display:block; }
+.hdm-layer { border-radius:4px; padding:16px 14px 16px; background:rgba(255,255,255,0.03); display:flex; flex-direction:column; }
+.hdm-layer-mock { border:2px dashed var(--orange); }
+.hdm-layer-demo { border:2px solid rgba(255,255,255,0.88); }
+.hdm-layer-out { border:1px solid rgba(255,255,255,0.18); }
+#how-data-moves h3 { color:#fff; font-size:1.05rem; font-weight:700; line-height:1.25; margin:0 0 8px; }
+.hdm-layer p { color:rgba(255,255,255,0.82); font-size:0.88rem; font-weight:400; line-height:1.45; margin:0; }
+.hdm-tag { display:inline-block; margin-top:auto; padding-top:14px; font-size:0.75rem; font-weight:600; line-height:1.35; }
+.hdm-layer-mock .hdm-tag { color:var(--orange); }
+.hdm-layer-demo .hdm-tag { color:#fff; }
+.hdm-layer-out .hdm-tag { color:rgba(255,255,255,0.72); }
+.hdm-ask { background:#fff; color:var(--navy); border-radius:18px 18px 18px 6px; padding:16px 16px 18px; align-self:center; }
+.hdm-ask-label { font-size:0.68rem; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:var(--orange); margin-bottom:8px; }
+.hdm-ask p { margin:0; font-size:1rem; font-weight:500; line-height:1.4; }
+.hdm-legend { display:flex; flex-wrap:wrap; gap:10px 22px; margin:22px 0 0; color:rgba(255,255,255,0.7); font-size:0.78rem; line-height:1.4; }
+.hdm-legend span { display:inline-flex; align-items:center; gap:8px; }
+.hdm-swatch { width:18px; height:12px; border-radius:2px; flex:none; display:inline-block; }
+.hdm-swatch-demo { border:2px solid rgba(255,255,255,0.88); }
+.hdm-swatch-mock { border:2px dashed var(--orange); }
+@media (max-width:1040px) {
+  .hdm-flow { grid-template-columns:1fr; max-width:460px; gap:12px; }
+  .hdm-arrow svg { transform:rotate(90deg); }
+  .hdm-head { flex-direction:column; }
+  .hdm-inputs ul { display:grid; grid-template-columns:1fr 1fr; }
+}
 @media (max-width:1040px) { nav { flex-wrap:wrap; row-gap:12px; } .nav-links { width:100%; flex-wrap:wrap; } }
-@media (max-width:640px) { nav { padding:16px 24px; } nav .nav-links a { padding:8px 10px; font-size:0.68rem; } h1 em { white-space:normal; } .hero { padding:140px 24px 72px; } section { padding:64px 24px; } footer { padding:28px 24px; flex-direction:column; align-items:flex-start; } }
+@media (max-width:640px) { nav { padding:16px 24px; } nav .nav-links a { padding:8px 10px; font-size:0.68rem; } h1 em { white-space:normal; } .hero { padding:140px 24px 72px; } section { padding:64px 24px; } #how-data-moves { padding:56px 24px 40px; scroll-margin-top:200px; } footer { padding:28px 24px; flex-direction:column; align-items:flex-start; } }
 </style>
 </head>
 <body>
@@ -118,6 +155,60 @@ footer a:hover { color:var(--orange); }
 <li class="benefit"><div class="benefit-num">2</div><div class="benefit-title">Direct input on what gets built next</div></li>
 <li class="benefit"><div class="benefit-num">3</div><div class="benefit-title">Pricing locked in as a founding partner</div></li>
 </ul>
+</section>
+
+<section id="how-data-moves">
+<div class="hdm-inner">
+<div class="hdm-head">
+<div>
+<div class="section-label">Connected Intelligence</div>
+<h2>How data moves through Attrivix.</h2>
+<p class="hdm-sub">Six credit union systems feed three layers, all running inside the credit union's own Microsoft environment. The output is what Power BI and Copilot would answer questions from.</p>
+<p class="hdm-lead">This is the working prototype. Design partners help us take it into a real credit union.</p>
+</div>
+<p class="hdm-note">Working prototype, demo data</p>
+</div>
+<div class="hdm-flow">
+<div class="hdm-inputs">
+<div class="hdm-col-label">Inputs</div>
+<ul>
+<li>Core</li>
+<li>Consumer loans</li>
+<li>Mortgage loans</li>
+<li>Marketing</li>
+<li>Call center</li>
+<li>Website</li>
+</ul>
+</div>
+<div class="hdm-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h12M13 6l6 6-6 6"/></svg></div>
+<article class="hdm-layer hdm-layer-mock">
+<div class="hdm-kicker">Layer 1</div>
+<h3>Ingestion</h3>
+<p>The six credit union systems are brought in.</p>
+<div class="hdm-tag">Tested on mock systems</div>
+</article>
+<div class="hdm-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h12M13 6l6 6-6 6"/></svg></div>
+<article class="hdm-layer hdm-layer-demo">
+<div class="hdm-kicker">Layer 2</div>
+<h3>Resolution and logic</h3>
+<p>Records are tokenized and matched to one person, or to the same household.</p>
+<div class="hdm-tag">Shown on demo data</div>
+</article>
+<div class="hdm-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h12M13 6l6 6-6 6"/></svg></div>
+<article class="hdm-layer hdm-layer-out">
+<div class="hdm-kicker">Layer 3</div>
+<h3>Output</h3>
+<p>Sample dashboards are the output.</p>
+<div class="hdm-tag">Sample dashboards</div>
+</article>
+<div class="hdm-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h12M13 6l6 6-6 6"/></svg></div>
+<div class="hdm-ask">
+<div class="hdm-ask-label">Illustrative question</div>
+<p>Which March campaigns drove funded auto loans?</p>
+</div>
+</div>
+<p class="hdm-legend"><span><i class="hdm-swatch hdm-swatch-demo" aria-hidden="true"></i> Solid outline: shown on demo data.</span><span><i class="hdm-swatch hdm-swatch-mock" aria-hidden="true"></i> Dashed orange outline: tested on mock systems, not yet in a real credit union.</span></p>
+</div>
 </section>
 
 <div class="close-strip">
