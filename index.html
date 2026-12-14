@@ -74,11 +74,16 @@ h2 em { font-style:normal; color:var(--orange-mid); }
 .hiw-result-line { color:var(--navy); font-size:1.02rem; font-weight:500; line-height:1.35; }
 .hiw-result-line + .hiw-result-line { margin-top:8px; }
 .hiw-line { margin-top:28px; color:var(--navy); font-weight:600; font-size:1.2rem; }
-.hiw-actions { display:flex; flex-wrap:wrap; align-items:center; gap:14px 22px; margin-top:36px; }
-.hiw-proto { color:var(--orange); font-size:0.95rem; font-weight:600; text-decoration:none; background:none; border:none; }
-.hiw-proto:hover { text-decoration:underline; text-underline-offset:3px; }
+.hiw-actions { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-top:36px; }
+.hiw-actions .btn-primary { border:1.5px solid transparent; }
+.hiw-proto { display:inline-block; background:transparent; color:var(--navy); padding:15px 36px; font-size:0.85rem; font-weight:500; line-height:1.6; text-decoration:none; text-align:center; border:1.5px solid var(--navy); border-radius:2px; }
+.hiw-proto:hover { background:var(--navy); color:var(--white); }
 .hiw-proto:focus { outline:none; }
 html.keyboard-nav .hiw-proto:focus-visible { outline:2px solid var(--orange); outline-offset:3px; }
+@media (max-width:640px) {
+  .hiw-actions { flex-direction:column; align-items:stretch; }
+  .hiw-actions .btn-primary, .hiw-actions .hiw-proto { width:100%; }
+}
 .hiw-report-lead { margin:40px 0 14px; color:var(--navy); font-size:0.98rem; font-weight:400; max-width:640px; line-height:1.5; }
 @media (max-width:768px) {
   .hiw-flow { grid-template-columns:1fr; justify-items:center; gap:14px; }
